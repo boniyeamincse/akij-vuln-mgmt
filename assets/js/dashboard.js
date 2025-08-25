@@ -15,4 +15,12 @@
       }
     });
   });
+
+  const mobileMenuBtn = document.querySelector(".mobile-menu-btn");
+  const mobileMenu = document.querySelector(".mobile-menu");
+
+  mobileMenuBtn.addEventListener("click", () => {
+    const isMenuOpen = mobileMenu.style.display === "block";
+    mobileMenu.style.display = isMenuOpen ? "none" : "block";
+  });
 })();

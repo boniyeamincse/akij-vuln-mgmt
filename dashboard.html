@@ -11,7 +11,7 @@
     <div class="brand-row">
       <img src="assets/img/Akij_Group_logo.svg.png" alt="Akij Group" class="logo" onerror="this.style.display='none'"/>
       <div>
-        <h1>Akij Vulnerability Dashboard</h1>
+        <h1>Akij Group Vulnerability Dashboard</h1>
         <p class="muted">Quick links to scanners</p>
       </div>
     </div>
@@ -21,30 +21,62 @@
     <button class="btn ghost mobile-menu-btn" aria-label="Menu">&#9776;</button>
   </header>
 
+  <div class="mobile-menu">
+    <a href="#">OpenVAS Documentation</a>
+    <a href="#">Acunetix Documentation</a>
+    <a href="MAINTENANCE.md">Maintenance Guide</a>
+  </div>
+
   <main class="tiles">
-    <article class="tile" tabindex="0" role="link" data-href="https://192.168.230.130:9392/">
+    <article class="tile" tabindex="0" role="link" data-href="http://192.168.230.134:939/">
       <div class="tile-body text-center">
         <div class="tile-icon">&#128737;</div>
         <h2>Openvus</h2>
         <p class="muted">Greenbone/OpenVAS web console</p>
       </div>
-      <button class="btn primary">Go to 9392 →</button>
+      <button class="btn primary">Go to</button>
     </article>
 
-    <article class="tile" tabindex="0" role="link" data-href="https://192.168.230.130:3443/">
+    <article class="tile" tabindex="0" role="link" data-href="https://192.168.230.134:3443/">
       <div class="tile-body text-center">
         <div class="tile-icon">&#128272;</div>
         <h2>Acuntics</h2>
         <p class="muted">Acunetix web console</p>
       </div>
-      <button class="btn primary">Go to 3443 →</button>
+      <button class="btn primary">Go to</button>
     </article>
   </main>
+
+  <section class="features">
+    <div class="feature-col">
+      <h3>Openvus Features</h3>
+      <ul>
+        <li>Feature 1</li>
+        <li>Feature 2</li>
+        <li>Feature 3</li>
+      </ul>
+    </div>
+    <div class="feature-col">
+      <h3>Acunetix Features</h3>
+      <ul>
+        <li>Feature A</li>
+        <li>Feature B</li>
+        <li>Feature C</li>
+      </ul>
+    </div>
+  </section>
 
   <section class="notice">
     <p class="small">⚠️ Internal resources only. Ensure your browser trusts the TLS certificates for these hosts/ports.</p>
   </section>
 
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Akij Group. All rights reserved.</p>
+  </footer>
+
   <script src="assets/js/dashboard.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>

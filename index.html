@@ -10,31 +10,46 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
-<body class="bg">
-  <main class="container gate" role="main">
-    <header class="header text-center">
-      <div class="brand">
-        <img src="assets/img/Akij_Group_logo.svg.png" alt="Akij Group" class="logo" onerror="this.style.display='none'"/>
-        <h1>Akij Group Vulnerability Management System</h1>
-        <p class="muted">Author: <strong>Boni Yeamin</strong><br/><a href="mailto:boni@akijgroup.co">boni@akijgroup.co</a><br/>Cybersecurity Engineer<br/>Akij Group</p>
-      </div>
-    </header>
+<body class="login-bg">
+  <div class="login-container">
+    <div class="login-panel">
+      <div class="login-form">
+        <header class="header text-center">
+          <div class="brand">
+            <img src="assets/img/Akij_Group_logo.svg.png" alt="Akij Group" class="logo" onerror="this.style.display='none'"/>
+            <h1>Akij Group Vulnerability Management System</h1>
+          </div>
+        </header>
 
-    <section class="panel" aria-labelledby="access-title">
-      <h2 id="access-title" class="text-center">Secure Access</h2>
-      <form id="accessForm" class="form" autocomplete="off">
-        <label for="password">Password</label>
-        <div class="password-row">
-          <input type="password" id="password" name="password" required placeholder="Enter password" minlength="4" />
-          <button type="button" id="togglePw" class="btn ghost" aria-label="Show password">👁</button>
-        </div>
-        <button class="btn primary" type="submit">Enter Dashboard</button>
-        <p id="error" class="error" role="alert" aria-live="assertive" hidden>Invalid password. Try again.</p>
-      </form>
-      <p class="small muted">Note: This is a static front‑end gate (client‑side only). For production, add a real backend auth.</p>
-    </section>
-  </main>
+        <section class="panel" aria-labelledby="access-title">
+          <h2 id="access-title" class="text-center">Secure Access</h2>
+          <form id="accessForm" class="form" autocomplete="off">
+            <label for="password">Password</label>
+            <div class="password-row">
+              <input type="password" id="password" name="password" required placeholder="Enter password" minlength="4" />
+              <button type="button" id="togglePw" class="btn ghost" aria-label="Show password">👁</button>
+            </div>
+            <button class="btn primary" type="submit">Enter Dashboard</button>
+            <p id="error" class="error" role="alert" aria-live="assertive" hidden>Invalid password. Try again.</p>
+          </form>
+          <p class="small muted">Note: This is a static front‑end gate (client‑side only). For production, add a real backend auth.</p>
+        </section>
+      </div>
+      <div class="welcome-panel">
+        <h2>Welcome</h2>
+        <p>This portal provides access to the Akij Group Vulnerability Management system.</p>
+        <p>Author: <strong>Boni Yeamin</strong><br/><a href="mailto:boni@akijgroup.co">boni@akijgroup.co</a><br/>Cybersecurity Engineer<br/>Akij Group</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Akij Group. All rights reserved.</p>
+  </footer>
 
   <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
